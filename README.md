@@ -4,6 +4,22 @@ A console app in C++ that tracks study time over a week and scores each day's en
 
 The student logs how many minutes they spent on each of five subjects (English, Math, History, Science, IDH) for each of 7 days. The program then works out daily totals, scores, subject breakdowns and best and worst days, and can show how extra practice time would change the results.
 
+## Screenshots
+
+These come from a run with a sample week of study data. The text is the program's real output. The colors and window frame were added for display, since the program prints plain text.
+
+**Daily performance report**
+
+![Main menu and daily performance report](screenshots/1-performance-report.png)
+
+**Subject analytics and best and worst days**
+
+![Time per subject, and the best and worst days](screenshots/2-analytics-best-worst.png)
+
+**Extra practice time simulation**
+
+![Scores before and after adding 30 minutes a day](screenshots/3-extra-time-simulation.png)
+
 ## Features
 
 The program runs from a menu with these options:
